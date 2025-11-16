@@ -1,5 +1,9 @@
-.env
-.main.py
-.test_inactive.py
-.venv
-.__pycache__
+echo "venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env/
+.vscode/
+.idea/" >> .gitignore
