@@ -1,3 +1,5 @@
 .env
 .main.py
 .test_inactive.py
+.venv
+.__pycache__
